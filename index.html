@@ -272,7 +272,7 @@ footer { padding: 2rem 6vw; border-top: 1px solid var(--border); display: flex; 
     <p class="hero-tagline">Econometric foundation. Machine learning specialisation. Production-ready pipelines from raw data to boardroom insight.</p>
     <div class="hero-ctas">
       <a href="#projects" class="btn-navy">View Projects</a>
-      <a href="Chido_Zinyakatira_CV_4.pdf" class="btn-outline" target="_blank">Download CV</a>
+      <a href="Chido_Zinyakatira_CV.pdf" class="btn-outline" target="_blank">Download CV</a>
       <a href="#contact" class="btn-outline">Get In Touch</a>
     </div>
   </div>
@@ -301,7 +301,7 @@ footer { padding: 2rem 6vw; border-top: 1px solid var(--border); display: flex; 
   <div class="about-grid">
     <div class="about-text">
       <p>I'm a <strong>Data Scientist</strong> based in Harare, Zimbabwe, with a dual foundation in <strong>Economic Science (Wits)</strong> and <strong>Data Science Honours with Distinction (Eduvos)</strong>. My work sits at the intersection of rigorous statistical modelling and production-grade engineering.</p>
-      <p>Nine months of professional experience at a <strong>FAIS-regulated financial services firm</strong> taught me how data work lives or dies by its compliance, auditability, and communication -- not just its accuracy.</p>
+      <p>My professional experience in insurance, including at a <strong>FAIS-regulated brokerage</strong>, has taught me that data work lives or dies by its compliance, auditability, and communication -- not just its accuracy.</p>
       <p>I've competed globally on Zindi, reaching <strong>top 17%</strong> (131/766) in Financial Health ML. I build pipelines that run, dashboards that get used, and models that inform decisions that matter.</p>
       <p>Seeking fully remote, global roles. Available immediately.</p>
     </div>
@@ -363,33 +363,33 @@ footer { padding: 2rem 6vw; border-top: 1px solid var(--border); display: flex; 
         <div>
           <div class="fc-num">Featured — 01</div>
           <div style="margin:0.6rem 0"><span class="badge b-eng">Data Engineering</span></div>
-          <div class="fc-title">African Economic<br>Intelligence Pipeline</div>
+          <div class="fc-title">Macro Radar: Zimbabwe’s<br>Inflation vs the World</div>
         </div>
-        <p class="fc-desc">A production-style data engineering pipeline ingesting World Bank economic indicators for 48 African countries -- transformed through dbt, orchestrated with Airflow 2.8, stored in BigQuery, and visualised in Power BI. Covers 24 years of data (~9K rows) across 8 indicators. Fully Dockerised.</p>
+        <p class="fc-desc">An end-to-end pipeline comparing Zimbabwe’s inflation with six other countries. World Bank data is loaded into BigQuery, modelled and tested with dbt, orchestrated by Airflow in Docker, and served to a live Looker Studio dashboard.</p>
         <div class="fc-meta">
-          <div class="fc-stack"><span class="stack-pill">Python</span><span class="stack-pill">BigQuery</span><span class="stack-pill">dbt Cloud</span><span class="stack-pill">Airflow 2.8</span><span class="stack-pill">Power BI</span><span class="stack-pill">Docker</span></div>
+          <div class="fc-stack"><span class="stack-pill">Python</span><span class="stack-pill">BigQuery</span><span class="stack-pill">dbt Core</span><span class="stack-pill">Airflow</span><span class="stack-pill">Docker</span><span class="stack-pill">Looker Studio</span></div>
           <div class="fc-links">
-            <a href="https://github.com/chidozinyakatira/african-econ-pipeline" class="plink" target="_blank">GitHub →</a>
-            <a href="https://chidozinyakatira.github.io/african-econ-pipeline/" class="plink" target="_blank">Live Site →</a>
+            <a href="https://github.com/chidozinyakatira/macro-radar" class="plink" target="_blank">GitHub →</a>
+            <a href="https://datastudio.google.com/reporting/596fb75f-a118-4dbb-8e6e-1c7a63d4b64c" class="plink" target="_blank">Live Dashboard →</a>
+            <a href="https://chidozinyakatira.github.io/macro-radar/" class="plink" target="_blank">Live Site →</a>
           </div>
         </div>
       </div>
       <div class="fc-visual">
-        <div class="vis-label">Pipeline Architecture</div>
+        <div class="vis-label">Pipeline Architecture · Orchestrated by Airflow</div>
         <div class="pipeline">
           <div class="pnode hi">World Bank<br>API</div><div class="parr">→</div>
           <div class="pnode">Python<br>Ingest</div><div class="parr">→</div>
           <div class="pnode hi">BigQuery</div><div class="parr">→</div>
-          <div class="pnode">dbt<br>Cloud</div><div class="parr">→</div>
-          <div class="pnode hi">Airflow</div><div class="parr">→</div>
-          <div class="pnode">Power<br>BI</div>
+          <div class="pnode">dbt<br>Core</div><div class="parr">→</div>
+          <div class="pnode hi">Looker<br>Studio</div>
         </div>
         <div style="margin-top:1rem">
-          <div class="pstat"><span class="pstat-k">Countries</span><span class="pstat-v">48 African nations</span></div>
-          <div class="pstat"><span class="pstat-k">Indicators</span><span class="pstat-v">8 economic metrics</span></div>
-          <div class="pstat"><span class="pstat-k">Time range</span><span class="pstat-v">2000 -- 2023</span></div>
-          <div class="pstat"><span class="pstat-k">Dataset</span><span class="pstat-v">~9,000 rows</span></div>
-          <div class="pstat"><span class="pstat-k">Infrastructure</span><span class="pstat-v">Dockerised</span></div>
+        <div class="pstat"><span class="pstat-k">Countries</span><span class="pstat-v">7, incl. Zimbabwe</span></div>
+        <div class="pstat"><span class="pstat-k">Time range</span><span class="pstat-v">1990 – 2025</span></div>
+        <div class="pstat"><span class="pstat-k">Indicators</span><span class="pstat-v">4 World Bank series</span></div>
+        <div class="pstat"><span class="pstat-k">Zimbabwe peak</span><span class="pstat-v">557% in 2020</span></div>
+        <div class="pstat"><span class="pstat-k">Data tests</span><span class="pstat-v">6 on staging layer</span></div>
         </div>
       </div>
     </div>
@@ -400,6 +400,34 @@ footer { padding: 2rem 6vw; border-top: 1px solid var(--border); display: flex; 
       <div class="fc-content">
         <div>
           <div class="fc-num">Featured — 02</div>
+          <div style="margin:0.6rem 0"><span class="badge b-cmp">Product Analytics · A/B Testing</span></div>
+          <div class="fc-title">Cookie Cats A/B Test:<br>Where Should the First Gate Go?</div>
+        </div>
+        <p class="fc-desc">End-to-end analysis of a 90,189-player mobile game experiment, ending in a ship / don’t-ship recommendation. Covers validity checks, z-tests with confidence intervals, a bootstrap cross-check, a guardrail metric and power analysis.</p>
+        <div class="fc-meta">
+          <div class="fc-stack"><span class="stack-pill">Python</span><span class="stack-pill">statsmodels</span><span class="stack-pill">SciPy</span><span class="stack-pill">Bootstrap</span></div>
+          <div class="fc-links">
+            <a href="https://github.com/chidozinyakatira/Cookie-Cats-A-B-Testing" class="plink" target="_blank">GitHub →</a>
+            <a href="https://chidozinyakatira.github.io/Cookie-Cats-A-B-Testing/" class="plink" target="_blank">Live Site →</a>
+          </div>
+        </div>
+      </div>
+      <div class="fc-visual">
+        <div class="vis-label">Experiment Result</div>
+        <div class="pstat"><span class="pstat-k">Sample</span><span class="pstat-v">90,189 players</span></div>
+        <div class="pstat"><span class="pstat-k">7-day retention</span><span class="pstat-v">19.0% → 18.2%</span></div>
+        <div class="pstat"><span class="pstat-k">Change</span><span class="pstat-v">−0.8 pp</span></div>
+        <div class="pstat"><span class="pstat-k">95% CI</span><span class="pstat-v">−1.33 to −0.31 pp</span></div>
+        <div class="pstat"><span class="pstat-k">Decision</span><span class="pstat-v">Keep gate at level 30</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="feat-card">
+    <div class="fc-inner">
+      <div class="fc-content">
+        <div>
+          <div class="fc-num">Featured — 03</div>
           <div style="margin:0.6rem 0"><span class="badge b-res">Honours Research · 92%</span></div>
           <div class="fc-title">GDP Growth Forecasting<br>Under Economic Volatility</div>
         </div>
@@ -426,22 +454,6 @@ footer { padding: 2rem 6vw; border-top: 1px solid var(--border); display: flex; 
   </div>
 
   <div class="proj-grid">
-    <div class="pcard">
-  <div class="pc-num">03</div>
-  <span class="badge b-cmp">Product Analytics · A/B Testing</span>
-  <div class="pc-title">Cookie Cats A/B Test: Where Should the First Gate Go?</div>
-  <div class="pc-tools">Python · statsmodels · SciPy · Bootstrap</div>
-  <p class="pc-desc">End-to-end analysis of a 90,189-player mobile game experiment, ending in a ship / don't-ship recommendation. Covers validity checks, z-tests with confidence intervals, a bootstrap cross-check, a guardrail metric and power analysis.</p>
-  <ul class="pc-finds">
-    <li>7-day retention fell 0.8 pp (19.0% → 18.2%), 95% CI −1.33 to −0.31 pp</li>
-    <li>Recommendation: keep the first gate at level 30</li>
-  </ul>
-  <div class="pc-stack"><span class="stack-pill">Python</span><span class="stack-pill">statsmodels</span><span class="stack-pill">Bootstrap</span></div>
-  <div class="fc-links">
-    <a href="https://github.com/chidozinyakatira/Cookie-Cats-A-B-Testing" class="plink" target="_blank">GitHub →</a>
-    <a href="https://chidozinyakatira.github.io/Cookie-Cats-A-B-Testing/" class="plink" target="_blank">Live Site →</a>
-  </div>
-</div>
     <div class="pcard">
       <div class="pc-num">04</div>
       <span class="badge b-cmp">Zindi · Top 17% · 131/766</span>
@@ -491,7 +503,7 @@ footer { padding: 2rem 6vw; border-top: 1px solid var(--border); display: flex; 
       <div class="pc-stack"><span class="stack-pill">Hadoop</span><span class="stack-pill">MapReduce</span><span class="stack-pill">R</span></div>
     </div>
     <div class="pcard">
-      <div class="pc-num">010</div>
+      <div class="pc-num">10</div>
       <div class="pc-title">Product Demand Categorisation</div>
       <div class="pc-tools">Apache Hive · UDF · Big Data</div>
       <p class="pc-desc">Classified products into High / Medium / Low demand tiers using distributed SQL in Hive. Custom Hive UDF on aggregated transactional data for inventory decisions.</p>
@@ -520,7 +532,7 @@ footer { padding: 2rem 6vw; border-top: 1px solid var(--border); display: flex; 
       <div class="pc-stack"><span class="stack-pill">Python</span><span class="stack-pill">SARIMA</span><span class="stack-pill">statsmodels</span></div>
     </div>
     <div class="pcard">
-      <div class="pc-num">15</div>
+      <div class="pc-num">14</div>
       <div class="pc-title">Stock Volatility Forecasting (ARCH/GARCH)</div>
       <div class="pc-tools">Python · ARCH · GARCH · Financial Time Series</div>
       <p class="pc-desc">Models stock return volatility using ARCH(1), ARCH(2), and GARCH(1,1). GARCH outperforms by capturing long-run persistence. Validated with Ljung-Box and Engle ARCH diagnostics.</p>
@@ -550,17 +562,26 @@ footer { padding: 2rem 6vw; border-top: 1px solid var(--border); display: flex; 
     <div><div class="s-label">04 — Experience</div><h2 class="s-title">Professional<br>history</h2></div>
   </div>
   <div class="exp-item">
-    <div class="exp-date"><strong>Apr 2025 -- Dec 2025</strong>Johannesburg, ZA<br>FAIS-regulated</div>
+    <div class="exp-date"><strong>Jul 2026 – Present</strong>Harare, ZW<br>Remote</div>
     <div>
-      <div class="exp-role">Data &amp; Analytics Analyst</div>
+      <div class="exp-role">Insurance Division Administrator</div>
+      <div class="exp-co">Watchover — a subdivision of Fanset International</div>
+      <ul class="exp-list">
+        <li>Analyse operational and revenue data and present findings and recommendations to directors</li>
+        <li>Building a 2,500+ record client vehicle leads register from existing data, with a SQLite and Streamlit version planned to automate manual licence expiry checks</li>
+      </ul>
+    </div>
+  </div>
+  <div class="exp-item">
+    <div class="exp-date"><strong>Apr 2025 – Jul 2026</strong>Harare, ZW<br>Remote</div>
+    <div>
+      <div class="exp-role">Data Administrator</div>
       <div class="exp-co">Finhealth Risk Solutions (Pty) Ltd — FSP 53434</div>
       <ul class="exp-list">
-        <li>Built SQL/Python ETL pipelines consolidating multi-source financial data; automated anomaly detection reduced policy lapses by 15% through proactive risk flagging</li>
-        <li>Designed FSCA-aligned compliance monitoring dashboards in Tableau and Excel, replacing manual workflows and cutting reporting time significantly</li>
-        <li>Performed regression and time series analysis on 60+ client portfolios; translated findings into structured management reports and client-facing recommendations</li>
-        <li>Built a six-sheet FAIS compliance tracker (Excel, 161 formulas, conditional formatting) and commission dashboard covering 10 insurers across Sep 2024 -- Feb 2026</li>
-        <li>Automated commission reconciliation pipeline (Python/Jupyter) with PDF/Excel/text ingestion, insurer detection, and FAIS s.13B concentration flagging in under 10 minutes</li>
-        <li>Maintained full audit trail documentation aligned with FSCA regulatory standards</li>
+        <li>Automated commission reconciliation across 10+ insurers in Python, cutting processing time from hours to under 10 minutes (90% efficiency gain)</li>
+        <li>Built data pipelines and tracking tools to flag at-risk accounts, and a six-sheet compliance monitoring system with zero compliance breaches</li>
+        <li>Designed Tableau and Excel dashboards and monthly finance reports for the CFO and Finance Manager, documenting findings and methodology</li>
+        <li>Maintained confidential, audit-ready client, claims and complaints records under regulatory data requirements</li>
       </ul>
     </div>
   </div>
@@ -637,14 +658,14 @@ footer { padding: 2rem 6vw; border-top: 1px solid var(--border); display: flex; 
       <p>If you're building something data-driven and need someone who understands both the statistics and the system -- let's talk.</p>
       <div class="contact-btns">
         <a href="mailto:zinyakatirachido29@gmail.com" class="btn-navy">Send Email</a>
-        <a href="Chido_Zinyakatira_CV_4.pdf" class="btn-outline" target="_blank">Download CV</a>
+        <a href="Chido_Zinyakatira_CV.pdf" class="btn-outline" target="_blank">Download CV</a>
       </div>
     </div>
     <div class="clinks">
       <a class="clink" href="mailto:zinyakatirachido29@gmail.com"><div class="clink-left"><div class="clink-lbl">Email</div><div class="clink-val">zinyakatirachido29@gmail.com</div></div><span class="clink-arr">→</span></a>
       <a class="clink" href="https://linkedin.com/in/chido-zinyakatira-327246255" target="_blank"><div class="clink-left"><div class="clink-lbl">LinkedIn</div><div class="clink-val">chido-zinyakatira-327246255</div></div><span class="clink-arr">→</span></a>
       <a class="clink" href="https://github.com/chidozinyakatira" target="_blank"><div class="clink-left"><div class="clink-lbl">GitHub</div><div class="clink-val">github.com/chidozinyakatira</div></div><span class="clink-arr">→</span></a>
-      <a class="clink" href="https://chidozinyakatira.github.io/african-econ-pipeline/" target="_blank"><div class="clink-left"><div class="clink-lbl">Featured Project</div><div class="clink-val">African Economic Intelligence Pipeline</div></div><span class="clink-arr">→</span></a>
+      <a class="clink" href="https://chidozinyakatira.github.io/macro-radar/" target="_blank"><div class="clink-left"><div class="clink-lbl">Featured Project</div><div class="clink-val">Macro Radar: Zimbabwe’s Inflation vs the World</div></div><span class="clink-arr">→</span></a>
       <a class="clink" href="https://chidozinyakatira.github.io/gdp-forecasting-economic-volatility/" target="_blank"><div class="clink-left"><div class="clink-lbl">Honours Research</div><div class="clink-val">GDP Growth Forecasting Under Economic Volatility</div></div><span class="clink-arr">→</span></a>
     </div>
   </div>
